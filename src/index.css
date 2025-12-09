@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Poppins', ui-sans-serif, system-ui;
+  background: #f7f7fa;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-card border border-gold/40;
+}
+.badge {
+  @apply bg-badge text-white text-xs font-semibold px-4 py-1 rounded-badge absolute -top-4 right-8 shadow;
+}
+.circle-score {
+  @apply w-20 h-20 rounded-full border-4 border-gold flex items-center justify-center bg-white shadow;
+}
+.rank-num {
+  @apply text-3xl font-bold text-gold;
+}
